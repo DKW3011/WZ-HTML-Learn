@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <title>带边框的文字布局</title>
+    <style>
+        .container {
+            width: 300px;
+            margin: 50px auto;
+            padding: 20px;
+            border: 1px solid #ccc;
+        }
+        
+        .text-box {
+            /* 盒子模型核心样式 */
+            display: inline-block;
+            width: 80px;
+            height: 30px;
+            margin: 5px;
+            padding: 5px;
+            border: 2px solid #333;
+            /* 文字居中 */
+            text-align: center;
+            line-height: 30px;
+            font-size: 16px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- 每行四个字符（包含标点）用边框框起来 -->
+        <div class="text-box">你好，吗</div>
+        <div class="text-box">今天天</div>
+        <div class="text-box">气不错</div>
+        <div class="text-box">啊！哈</div>
+        
+        <div class="text-box">编程学</div>
+        <div class="text-box">习很有</div>
+        <div class="text-box">意思呢</div>
+        <div class="text-box">。是的</div>
+        
+        <div class="text-box">继续努</div>
+        <div class="text-box">力，加</div>
+        <div class="text-box">油！朋</div>
+        <div class="text-box">友们~</div>
+    </div>
+</body>
+</html>
